@@ -20,8 +20,9 @@ exec python3 -m sihiza_hud "\$@"
 EOF
 chmod +x "${BIN_DIR}/sihiza-hud"
 
-# 2. Vector icon
+# 2. Vector icons (app & tray)
 cp "${REPO_DIR}/assets/sihiza-hud.svg" "${ICON_DIR}/sihiza-hud.svg"
+cp "${REPO_DIR}/assets/sihiza-hud-tray.svg" "${ICON_DIR}/sihiza-hud-tray.svg"
 if command -v gtk-update-icon-cache >/dev/null 2>&1; then
   gtk-update-icon-cache -f -t "${HOME}/.local/share/icons/hicolor" >/dev/null 2>&1 || true
 fi

@@ -1,15 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
+    <linearGradient id="sihiza-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07172E"/>
+      <stop offset="55%" stop-color="#0B2C5D"/>
+      <stop offset="100%" stop-color="#113B78"/>
     </linearGradient>
-    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#3fb950"/>
+    <linearGradient id="sihiza-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#1B75BC"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="sihiza-pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E2A83B"/>
+    </linearGradient>
+    <linearGradient id="sihiza-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B75BC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#07172E" stop-opacity="0.1"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)" stroke="#38bdf8" stroke-width="4"/>
-  <path d="M22 68 L42 68 L52 38 L66 90 L78 52 L88 68 L106 68" fill="none" stroke="url(#pulse)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="98" cy="30" r="8" fill="#3fb950"/>
+  <!-- Rounded glass badge -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#sihiza-bg)" stroke="url(#sihiza-border)" stroke-width="4"/>
+  <!-- Inner shield silhouette -->
+  <path d="M64 22 L98 35 V62 C98 83 83 98 64 106 C45 98 30 83 30 62 V35 Z" fill="url(#sihiza-shield)" stroke="#2998E2" stroke-opacity="0.45" stroke-width="2.5"/>
+  <!-- Telemetry pulse + rising arrow -->
+  <path d="M26 68 L44 68 L53 42 L65 86 L76 54 L84 68 L98 46" fill="none" stroke="url(#sihiza-pulse)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M89 45 L100 44 L98 55" fill="none" stroke="#E2A83B" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Live status dot -->
+  <circle cx="96" cy="28" r="7" fill="#38BDF8" stroke="#07172E" stroke-width="2.5"/>
 </svg>

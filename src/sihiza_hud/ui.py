@@ -69,16 +69,32 @@ def _rgba_css(hex_color: str, alpha: float) -> str:
     return f"rgba({r}, {g}, {b}, {alpha:.2f})"
 
 
-def _find_icon_name_or_path() -> tuple[str, str | None]:
+def _find_icon_name_or_path(tray: bool = False) -> tuple[str, str | None]:
     here = Path(__file__).resolve().parent
+    names = ["sihiza-hud-tray", "sihiza-hud"] if tray else ["sihiza-hud"]
     candidates = [
         here.parent.parent / "assets",
         Path.home() / ".local" / "share" / "icons" / "hicolor" / "scalable" / "apps",
+        Path("/usr/share/icons/hicolor/scalable/apps"),
     ]
-    for d in candidates:
-        if (d / "sihiza-hud.svg").is_file():
-            return "sihiza-hud", str(d)
+    for nm in names:
+        for d in candidates:
+            if (d / f"{nm}.svg").is_file():
+                return nm, str(d)
     return "utilities-system-monitor", None
+
+
+def _apply_window_icon(win: Gtk.Window) -> None:
+    nm, theme_dir = _find_icon_name_or_path(tray=False)
+    if theme_dir:
+        svg = os.path.join(theme_dir, f"{nm}.svg")
+        if os.path.isfile(svg):
+            try:
+                win.set_icon_from_file(svg)
+                return
+            except Exception:
+                pass
+    win.set_icon_name(nm)
 
 
 class KVRow(Gtk.Box):
@@ -226,6 +242,7 @@ class HudWindow(Gtk.Window):
         self._drag_start_pos = [24, 24]
 
         self.set_title(title)
+        _apply_window_icon(self)
         self.set_decorated(False)
         self.set_app_paintable(True)
         self.set_resizable(False)
@@ -451,6 +468,7 @@ class SettingsDialog(Gtk.Dialog):
             flags=Gtk.DialogFlags.DESTROY_WITH_PARENT,
         )
         self.controller = controller
+        _apply_window_icon(self)
         self.set_default_size(680, 620)
         self.add_button(controller.t("btn_close"), Gtk.ResponseType.CLOSE)
         self.connect("response", lambda *_: self.destroy())
@@ -2432,7 +2450,7 @@ class HudController:
         if not HAS_INDICATOR:
             self.indicator = None
             return
-        icon_name, theme_dir = _find_icon_name_or_path()
+        icon_name, theme_dir = _find_icon_name_or_path(tray=True)
         self.indicator = AyatanaAppIndicator3.Indicator.new(
             "sihiza-hud",
             icon_name,
@@ -2440,7 +2458,7 @@ class HudController:
         )
         if theme_dir:
             self.indicator.set_icon_theme_path(theme_dir)
-            svg_file = os.path.join(theme_dir, "sihiza-hud.svg")
+            svg_file = os.path.join(theme_dir, f"{icon_name}.svg")
             if os.path.isfile(svg_file):
                 self.indicator.set_icon_full(svg_file, "Sihiza HUD")
         self.indicator.set_title(__app_name__)

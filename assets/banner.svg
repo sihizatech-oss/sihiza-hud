@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061326"/>
+      <stop offset="55%" stop-color="#0B2C5D"/>
+      <stop offset="100%" stop-color="#134287"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#1B75BC"/>
+      <stop offset="100%" stop-color="#E2A83B"/>
+    </linearGradient>
+    <linearGradient id="pulse-hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E2A83B"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#bg-hero)"/>
+  <rect x="2" y="2" width="896" height="216" rx="16" fill="none" stroke="#1B75BC" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Subtle grid accent -->
+  <path d="M560 0 V220 M640 0 V220 M720 0 V220 M800 0 V220 M520 60 H900 M520 120 H900 M520 180 H900" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+  <!-- Shield Emblem -->
+  <g transform="translate(52, 46)">
+    <rect x="0" y="0" width="128" height="128" rx="28" fill="#07172E" stroke="url(#accent-line)" stroke-width="3.5"/>
+    <path d="M64 18 L100 32 V62 C100 84 84 100 64 108 C44 100 28 84 28 62 V32 Z" fill="#1B75BC" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M24 68 L44 68 L53 40 L65 88 L77 52 L85 68 L100 44" fill="none" stroke="url(#pulse-hero)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M90 43 L102 42 L100 54" fill="none" stroke="#E2A83B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="98" cy="26" r="6.5" fill="#38BDF8"/>
+  </g>
+  <!-- Title & Tagline -->
+  <text x="212" y="96" font-family="Inter, Segoe UI, Ubuntu, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Sihiza HUD</text>
+  <rect x="212" y="112" width="140" height="4" rx="2" fill="url(#accent-line)"/>
+  <text x="212" y="146" font-family="Inter, Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="500" fill="#BAE6FD">Minimalist Linux Desktop, Network &amp; Cloud Infrastructure HUD</text>
+  <text x="212" y="174" font-family="Inter, Segoe UI, Ubuntu, sans-serif" font-size="14" fill="#94A3B8">GTK 3 · Wayland LayerShell · Zabbix Templates · Root-Cause Connectivity · ~45 MB PSS</text>
+</svg>
