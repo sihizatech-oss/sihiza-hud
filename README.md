@@ -20,6 +20,12 @@
 
 Most monitoring tools are either heavy browser dashboards or terminal-only utilities. **Sihiza HUD** lives quietly on your desktop wallpaper or system tray, giving you instant visibility into your local workstation, Wi-Fi/Ethernet & ISP health, websites, Docker containers, and remote SSH/AWS servers — **without telemetry, heavy runtimes, or false-alarm spam**.
 
+## Product Demo (EN / ES)
+
+> Watch the 20s overview: [assets/sihiza-hud-promo.mp4](assets/sihiza-hud-promo.mp4) *(regenerable via `./scripts/render_promo_video.py`)*
+
+<video src="assets/sihiza-hud-promo.mp4" controls width="100%"></video>
+
 ---
 
 ## Features
