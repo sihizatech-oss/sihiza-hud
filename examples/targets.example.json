@@ -1,0 +1,29 @@
+{
+  "websites": [
+    {"name": "Example Portal", "url": "https://example.com"},
+    {"name": "Status Page", "url": "https://www.cloudflare.com"}
+  ],
+  "health_endpoints": [
+    {"name": "API Health", "url": "https://httpbin.org/json"}
+  ],
+  "local_services": [
+    {"name": "Local Web", "url": "http://127.0.0.1:8080/health"}
+  ],
+  "local_disks": [
+    {"name": "Root", "path": "/"}
+  ],
+  "rclone_service": {
+    "name": "Cloud Drive",
+    "unit": "",
+    "user": true,
+    "cache_dir": ""
+  },
+  "aws": {
+    "enabled": false,
+    "host": "your-server-ip-or-host",
+    "region": "us-east-1",
+    "instance": "my-vps",
+    "ssh_user": "ubuntu",
+    "ssh_key": "~/.ssh/id_ed25519"
+  }
+}

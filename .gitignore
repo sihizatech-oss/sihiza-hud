@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.pem
+*.key
+*.sql
+targets.json
+alerts.json
+ui.json
+.vscode/
