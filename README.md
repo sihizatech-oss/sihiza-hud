@@ -25,7 +25,6 @@ Most monitoring tools are either heavy browser dashboards or terminal-only utili
 https://github.com/user-attachments/assets/de29697e-d503-47d5-a9ad-2d864185964e
 
 
-<img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/6b2fc8fc-7f09-4a81-b2c4-723e341dc2c2" />
 
 <img width="404" height="795" alt="image" src="https://github.com/user-attachments/assets/90f3bcee-f906-4c1c-8c05-b1afe77e9268" />
 
