@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -468,7 +469,7 @@ def collect_cloud_concurrent(
             if ok_home:
                 web_ok_cnt += 1
             details = [
-                ("HTTP", f'<span foreground="#3fb950">● {st_home}</span> ({ms_home}ms)' if ok_home else f'<span foreground="#f85149">✕ {st_home}</span>', True)
+                ("HTTP", f'<span foreground="#3fb950">● {st_home}</span> ({ms_home}ms)' if ok_home else f'<span foreground="#f85149">✕ {html.escape(str(st_home))}</span>', True)
             ]
             if ssl_info:
                 d = ssl_info["days"]

@@ -2154,6 +2154,46 @@ class SettingsDialog(Gtk.Dialog):
         sound_chk.connect("toggled", lambda c: self._save_alert("sound_enabled", c.get_active()))
         box.pack_start(sound_chk, False, False, 0)
 
+        test_hb = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        test_sev_cb = Gtk.ComboBoxText()
+        test_sev_cb.append("warning", "⚠ Advertencia (Warning)")
+        test_sev_cb.append("high", "🟠 Alto (High)")
+        test_sev_cb.append("disaster", "🔴 Crítico (Disaster)")
+        test_sev_cb.append("ok", "🟢 Resuelto (OK)")
+        test_sev_cb.append("all", "🎨 Probar los 4 niveles")
+        test_sev_cb.set_active_id("warning")
+        btn_test_notif = Gtk.Button(label="🔔 Probar notificación")
+
+        def on_test_notif(_b):
+            sel = test_sev_cb.get_active_id() or "warning"
+            demos = (
+                [
+                    ("ok", "low", "OK — Prueba Sihiza HUD", "Servicio recuperado correctamente"),
+                    ("warning", "normal", "[ADVERTENCIA] Prueba Sihiza HUD", "Latencia o uso elevado (ejemplo)"),
+                    ("high", "normal", "[ALTO] Prueba Sihiza HUD", "DNS del equipo o umbral alto (ejemplo)"),
+                    ("disaster", "critical", "[CRÍTICO] Prueba Sihiza HUD", "Servicio caído o fallo crítico (ejemplo)"),
+                ]
+                if sel == "all"
+                else [
+                    {
+                        "ok": ("ok", "low", "OK — Prueba Sihiza HUD", "Servicio recuperado correctamente"),
+                        "warning": ("warning", "normal", "[ADVERTENCIA] Prueba Sihiza HUD", "Latencia o umbral preventivo (ejemplo)"),
+                        "high": ("high", "normal", "[ALTO] Prueba Sihiza HUD", "Alerta de severidad alta (ejemplo)"),
+                        "disaster": ("disaster", "critical", "[CRÍTICO] Prueba Sihiza HUD", "Alerta crítica de ejemplo"),
+                    }[sel]
+                ]
+            )
+            for sev, urg, title_n, body_n in demos:
+                self.controller.alert_engine._send_notification(title_n, body_n, urgency=urg, severity=sev)
+            if bool(al.get("sound_enabled", True)):
+                snd_key = "resolved" if demos[-1][0] == "ok" else demos[-1][0]
+                play_sound(sounds_cfg.get(snd_key, "02_soft_marimba.wav"))
+
+        btn_test_notif.connect("clicked", on_test_notif)
+        test_hb.pack_start(test_sev_cb, False, False, 0)
+        test_hb.pack_start(btn_test_notif, False, False, 0)
+        box.pack_start(test_hb, False, False, 0)
+
         # Per-severity sound selectors (10 sounds)
         snd_frame = Gtk.Frame(label="Sonidos por criticidad")
         snd_grid = Gtk.Grid(column_spacing=8, row_spacing=6)
