@@ -22,9 +22,7 @@ Most monitoring tools are either heavy browser dashboards or terminal-only utili
 
 ## Product Demo (EN / ES)
 
-> Watch the 20s overview: [assets/sihiza-hud-promo.mp4](assets/sihiza-hud-promo.mp4) *(regenerable via `./scripts/render_promo_video.py`)*
-
-<video src="assets/sihiza-hud-promo.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/de29697e-d503-47d5-a9ad-2d864185964e
 
 ---
 
