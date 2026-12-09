@@ -24,6 +24,20 @@ Most monitoring tools are either heavy browser dashboards or terminal-only utili
 
 https://github.com/user-attachments/assets/de29697e-d503-47d5-a9ad-2d864185964e
 
+
+<img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/6b2fc8fc-7f09-4a81-b2c4-723e341dc2c2" />
+
+<img width="404" height="795" alt="image" src="https://github.com/user-attachments/assets/90f3bcee-f906-4c1c-8c05-b1afe77e9268" />
+
+<img width="764" height="651" alt="image" src="https://github.com/user-attachments/assets/dc6f0db3-79fb-4b31-a8d2-4c80b0c4cf67" />
+
+<img width="764" height="651" alt="image" src="https://github.com/user-attachments/assets/dbc53391-3a81-4006-88fc-cad0d7faa29a" />
+
+<img width="764" height="651" alt="image" src="https://github.com/user-attachments/assets/a76694ca-e23a-4524-9dd7-a5a20d0c744c" />
+
+<img width="402" height="236" alt="image" src="https://github.com/user-attachments/assets/87efd2de-149f-422a-a909-d243bc814ac7" />
+
+
 ---
 
 ## Features
