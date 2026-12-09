@@ -48,6 +48,8 @@ def _parse_zabbix_yaml_fallback(raw_text: str) -> dict:
     cur_timeout = 5.0
     for line in raw_text.splitlines():
         s = line.strip()
+        if s.startswith("- "):
+            s = s[2:].strip()
         if s.startswith("key:"):
             cur_key = s.split(":", 1)[1].strip().strip("'\"")
             cur_timeout = 5.0

@@ -12,10 +12,17 @@ echo "Installing Sihiza HUD from: ${REPO_DIR}"
 
 mkdir -p "${BIN_DIR}" "${ICON_DIR}" "${APP_DIR}" "${SYSTEMD_DIR}" "${CFG_DIR}"
 
-# 1. Launcher script in ~/.local/bin/sihiza-hud
+# 1. Copy runtime files to ~/.local/share/sihiza-hud/app (works even if external drives are unmounted at boot)
+APP_HOME="${HOME}/.local/share/sihiza-hud/app"
+mkdir -p "${APP_HOME}"
+rm -rf "${APP_HOME}/src" "${APP_HOME}/assets" "${APP_HOME}/examples"
+cp -r "${REPO_DIR}/src" "${REPO_DIR}/assets" "${REPO_DIR}/examples" "${APP_HOME}/"
+find "${APP_HOME}/src" -name "__pycache__" -type d -exec rm -rf {} +
+
+# 2. Launcher script in ~/.local/bin/sihiza-hud
 cat > "${BIN_DIR}/sihiza-hud" <<EOF
 #!/usr/bin/env bash
-export PYTHONPATH="${REPO_DIR}/src\${PYTHONPATH:+:\$PYTHONPATH}"
+export PYTHONPATH="${APP_HOME}/src\${PYTHONPATH:+:\$PYTHONPATH}"
 exec python3 -m sihiza_hud "\$@"
 EOF
 chmod +x "${BIN_DIR}/sihiza-hud"

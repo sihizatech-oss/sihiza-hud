@@ -4,7 +4,8 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VERSION="1.0.0"
 PKG_NAME="sihiza-hud"
-BUILD_ROOT="${ROOT_DIR}/dist/${PKG_NAME}_${VERSION}_all"
+BUILD_ROOT="$(mktemp -d)"
+mkdir -p "${ROOT_DIR}/dist"
 
 rm -rf "${BUILD_ROOT}"
 mkdir -p \
