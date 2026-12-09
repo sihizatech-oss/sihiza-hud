@@ -108,7 +108,9 @@ I build open, lightweight tools like **Sihiza HUD** to give developers and sysad
 **Español:**  
 Desarrollo herramientas abiertas y ligeras como **Sihiza HUD** para aportar software sencillo, útil y sin telemetría para el día a día. Estoy construyendo este camino independiente mientras trabajo para saldar deudas personales y alcanzar tranquilidad para mi familia. Si esta herramienta te ahorra tiempo o te ayuda a monitorear tus equipos, cualquier aporte —por pequeño que sea— me ayuda directamente a mantenerla viva y crear más utilidades para la comunidad.
 
-Use the **♡ Sponsor** button at the top of the repository to support the project.
+Use the **♡ Sponsor** button at the top of the repository to support the project, or directly via:
+- **Ko-fi:** [ko-fi.com/sihiza](https://ko-fi.com/sihiza)
+- **PayPal:** [paypal.me/paypaluyo](https://paypal.me/paypaluyo)
 
 ---
 
