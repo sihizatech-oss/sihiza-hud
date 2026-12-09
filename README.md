@@ -110,14 +110,10 @@ User configuration lives in `~/.config/sihiza-hud/`:
 ## Support the Project / Apoya el proyecto
 
 **English:**  
-I build open, lightweight tools like **Sihiza HUD** to give developers and sysadmins simple, telemetry-free utilities for everyday work. I am building this independent path while working hard to pay off personal debts and achieve stability for my family. If this tool saves you time or helps you monitor your systems with peace of mind, any contribution — no matter how small — directly supports ongoing maintenance and future open-source tools.
-
-- **☕ Coffee ($3–$5):** A great boost to keep improving the project.
-- **🛠 Supporter ($10–$15/mo):** Ongoing support + priority review of template/integration ideas.
-- **🚀 Sponsor ($30+/mo):** Name/company mention in the README and priority setup support.
+I build open, lightweight tools like **Sihiza HUD** to give developers and sysadmins simple, telemetry-free utilities for everyday work. I am building this independent path while working hard to achieve stability for my and family. If this tool saves you time or helps you monitor your systems with peace of mind, any contribution — no matter how small — directly supports ongoing maintenance and future open-source tools.
 
 **Español:**  
-Desarrollo herramientas abiertas y ligeras como **Sihiza HUD** para aportar software sencillo, útil y sin telemetría para el día a día. Estoy construyendo este camino independiente mientras trabajo para saldar deudas personales y alcanzar tranquilidad para mi familia. Si esta herramienta te ahorra tiempo o te ayuda a monitorear tus equipos, cualquier aporte —por pequeño que sea— me ayuda directamente a mantenerla viva y crear más utilidades para la comunidad.
+Desarrollo herramientas abiertas y ligeras como **Sihiza HUD** para aportar software sencillo, útil y sin telemetría para el día a día. Estoy construyendo este camino independiente mientras trabajo para alcanzar tranquilidad para mi y familia. Si esta herramienta te ahorra tiempo o te ayuda a monitorear tus equipos, cualquier aporte —por pequeño que sea— me ayuda directamente a mantenerla viva y crear más utilidades para la comunidad.
 
 Use the **♡ Sponsor** button at the top of the repository to support the project, or directly via:
 - **Ko-fi:** [ko-fi.com/sihiza](https://ko-fi.com/sihiza)
